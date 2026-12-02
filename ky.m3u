@@ -115,8 +115,6 @@ https://cablered.iptvperu.tv:1936/cablered/espn7_new/playlist.m3u8
 #EXTINF:-1 tvg-id="I409.34887.schedulesdirect.org" tvg-name="west" tvg-logo="https://www.izzigo.tv/images/repository/992/256992-LOGO-m.png" group-title="Audio", west
 https://cablered.iptvperu.tv:1936/cablered/west/playlist.m3u8
 
-#EXTINF:-1 tvg-id="I409.34887.schedulesdirect.org" tvg-name="west" tvg-logo="https://www.izzigo.tv/images/repository/992/256992-LOGO-m.png" group-title="Audio", Zoomoo
-https://cablezoomoo_new/playlist.m3u8
 
 
 
