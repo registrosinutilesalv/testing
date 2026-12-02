@@ -228,10 +228,6 @@ https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 #EXTVLCOPT:network-caching=1000
 https://ccstreaming.packet.mx/WebRTCAppEE/streams/45.1_kd5oiNTTWO0gEOFc431277834_adaptive.m3u8
 
-#EXTINF:-1 tvg-id="I99.46607.schedulesdirect.org" tvg-name="azteca uno" tvg-chno="101" tvg-logo="https://www.izzigo.tv/images/repository/724/16975724-LOGO-m.png" group-title="TV Nacional", azteca uno
-#EXTVLCOPT:network-caching=1000
-https://mdstrm.com/live-stream-playlist/609b243156cca108312822a6.m3u8
-
 #EXTINF:-1 tvg-id="I409.34887.schedulesdirect.org" tvg-name="MasterChef 24/7" tvg-chno="285" tvg-logo="https://tvazteca.brightspotcdn.com/dims4/default/263fdb7/2147483647/strip/true/crop/601x478+0+0/resize/604x480!/format/webp/quality/80/?url=http%3A%2F%2Ftv-azteca-brightspot.s3.amazonaws.com%2F01%2Fbf%2Fd5291d104a2091433b3e6346a68b%2Fe-b-manos-ott-logo-mc-1920x1080-1.png" group-title="TV Nacional", MasterChef 24/7
 #EXTVLCOPT:network-caching=1000
 https://mdstrm.com/live-stream-playlist/69f3bde44a6aa2a6ccaf1b38.m3u8
@@ -252,10 +248,6 @@ https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 #EXTVLCOPT:network-caching=1000
 https://notusaauth.univision.com/api/v3/akamai-auth/token-auth?url=https://channel02secure-notusa.akamaized.net/hls/live/2023914/event01/index.m3u8&redirect=true
 
-#EXTINF:-1 tvg-id="I270.102406.schedulesdirect.org" tvg-name="azteca 7" tvg-chno="107" tvg-logo="https://www.izzigo.tv/images/repository/878/7809878-LOGO-m.png" group-title="TV Nacional", azteca 7
-#EXTVLCOPT:network-caching=1000
-https://mdstrm.com/live-stream-playlist/609ad46a7a441137107d7a81.m3u8
-
 #EXTINF:-1 tvg-id="I723.28440.schedulesdirect.org" tvg-name="MEXIQUENSE TELEVISIÓN" tvg-chno="153" tvg-logo="https://www.izzigo.tv/images/repository/919/12018919-LOGO-m.png" group-title="TV Nacional", MEXIQUENSE TELEVISIÓN
 #EXTVLCOPT:network-caching=1000
 https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
@@ -272,10 +264,6 @@ https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 #EXTVLCOPT:network-caching=1000
 https://s5.mexside.net:1936/tvmigrante/tvmigrante/chunklist.m3u8
 
-#EXTINF:-1 tvg-id="I5.104892.schedulesdirect.org" tvg-name="a más+" tvg-chno="41" tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/605535-8c.png" group-title="Abierta", a más+
-#EXTVLCOPT:network-caching=1000
-https://mdstrm.com/live-stream-playlist/60b56be1000ea50835fa1e63.m3u8
-
 #EXTINF:-1 tvg-id="I202.61404.schedulesdirect.org" tvg-name="corazón" tvg-chno="112" tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/1083007-8c.png" group-title="Abierta", corazón
 #EXTVLCOPT:network-caching=1000
 https://azt-cz.otteravision.com/azt/cz/cz_720p_high.m3u8
@@ -288,17 +276,9 @@ https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3
 #EXTVLCOPT:network-caching=1000
 https://amg01602-themahqfrance-vivekanald-samsungspain-uu2zn.amagi.tv/playlist/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
 
-#EXTINF:-1 tvg-id="I409.34887.schedulesdirect.org" tvg-name="POPCORN CENTRAL" tvg-chno="260" tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/1182484-8c.png" group-title="Entretenimiento", POPCORN CENTRAL
-#EXTVLCOPT:network-caching=1000
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=16333
-
 #EXTINF:-1 tvg-id="I409.34887.schedulesdirect.org" tvg-name="MX NUESTRO CINE" tvg-chno="497" tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/1048602-8c.png" group-title="Cine", MX NUESTRO CINE
 #EXTVLCOPT:network-caching=1000 
 https://5fc584f3f19c9.streamlock.net/canal222/smil:canal222.smil/chunklist_w1580908101_b1428000_sleng.m3u8
-
-#EXTINF:-1 tvg-id="I181.72291.schedulesdirect.org" tvg-name="Canal Claro" tvg-chno="521" tvg-logo="https://images.pluto.tv/channels/68224482c5d53e1351aaf2f2/thumbnail.jpg?auto=&ixlib=react-9.1.5&w=224&h=124&dpr=2&q=50" group-title="Deporte Total", Canal Claro
-#EXTVLCOPT:network-caching=1000 
-https://jmp2.uk/plu-68224482c5d53e1351aaf2f2.m3u8
 
 #EXTINF:-1 tvg-id="I181.72291.schedulesdirect.org" tvg-name="Claro sports" tvg-chno="521" tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/1157139-8c.png" group-title="Deporte Total", Claro sports
 #EXTVLCOPT:network-caching=1000 
