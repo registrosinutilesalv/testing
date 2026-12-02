@@ -280,21 +280,9 @@ https://amg01602-themahqfrance-vivekanald-samsungspain-uu2zn.amagi.tv/playlist/a
 #EXTVLCOPT:network-caching=1000 
 https://5fc584f3f19c9.streamlock.net/canal222/smil:canal222.smil/chunklist_w1580908101_b1428000_sleng.m3u8
 
-#EXTINF:-1 tvg-id="I181.72291.schedulesdirect.org" tvg-name="Claro sports" tvg-chno="521" tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/1157139-8c.png" group-title="Deporte Total", Claro sports
-#EXTVLCOPT:network-caching=1000 
-https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8
-
-#EXTINF:-1 tvg-id="I409.34887.schedulesdirect.org" tvg-name="tv azteca deportes" tvg-chno="525" tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/1085179-8c.png" group-title="Deporte Total", tv azteca deportes
-#EXTVLCOPT:network-caching=1000
-https://apollo.production-public.tubi.io/live/azteca-deportes-network-ootAAI.m3u8
-
 #EXTINF:-1 tvg-id="I409.34887.schedulesdirect.org" tvg-name="PLURAL TV" tvg-chno="639" tvg-logo="http://imgfz.com/i/3N2VnXY.png" group-title="Noticias", PLURAL TV
 #EXTVLCOPT:network-caching=1000
 https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
-
-#EXTINF:-1 tvg-id="I156.44479.schedulesdirect.org" tvg-name="CGTN ESPAÑOL" tvg-chno="660" tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/425431-8c.png" group-title="Internacionales", CGTN ESPAÑOL
-#EXTVLCOPT:network-caching=1000
-https://espanol-livews.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
 
 #EXTINF:-1 tvg-id="I409.34887.schedulesdirect.org" tvg-name="COMBATV" tvg-chno="544" tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/1240427-8c.png" group-title="Deportes", COMBATV
 #EXTVLCOPT:network-caching=1000
@@ -311,14 +299,6 @@ https://aym-as.otteravision.com/aym/as/as_1080p.m3u8
 #EXTINF:-1 tvg-id="I409.34887.schedulesdirect.org" tvg-name="travelxp ⁴ᴷ" tvg-chno="385" tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/1178150-8c.png" group-title="Mundo y Cultura", travelxp ⁴ᴷ
 #EXTVLCOPT:network-caching=1000
 https://travelxp-travelxp-5-eu.rakuten.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="I409.34887.schedulesdirect.org" tvg-name="LOVE NATURE en Español" tvg-chno="385" tvg-logo="https://i.postimg.cc/xdbVDrtG/love-nature-en-espanol.png" group-title="Mundo y Cultura", LOVE NATURE en Español
-#EXTVLCOPT:network-caching=1000
-https://cors-proxy.cooks.fyi:443/https://amg01515-amg01515c17-xumo-us-2489.playouts.now.amagi.tv/bamus-lovenaturespanish-roku/playlist.m3u8
-
-#EXTINF:-1 tvg-id="I409.34887.schedulesdirect.org" tvg-name="Vive Kanal D Drama" tvg-chno="385" tvg-logo="https://i.postimg.cc/TwYJ6M5L/vivekddrama.webp" group-title="Mundo y Cultura", Vive Kanal D Drama
-#EXTVLCOPT:network-caching=1000
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u
 
 #EXTINF:-1 tvg-id="I733.16217.schedulesdirect.org" tvg-name="tve" tvg-chno="230" tvg-logo="https://www.izzigo.tv/images/repository/141/6723141-LOGO-m.png" group-title="Entretenimiento", tve
 #EXTVLCOPT:network-caching=1000
@@ -351,10 +331,6 @@ https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8#t=0.1
 #EXTVLCOPT:network-caching=1000
 https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="I305.40704.schedulesdirect.org" tvg-name="euro news. español" tvg-chno="615" tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/1181418-8c.png" group-title="Noticias", euro news. español
-#EXTVLCOPT:network-caching=1000
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/euronews-spa/euronews-es.m3u8?ads.vf=DLlKFAN37a8
-
 #EXTINF:-1 tvg-id="I348.105781.schedulesdirect.org" tvg-name="FRANCE 24 español" tvg-chno="628" tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/425437-8c.png" group-title="Noticias", FRANCE 24 español
 #EXTVLCOPT:network-caching=1000
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
@@ -370,14 +346,6 @@ https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8?ads.vf=58GrEFelNTK
 #EXTINF:-1 tvg-id="I462.110114.schedulesdirect.org" tvg-name="MARÍA VISIÓN" tvg-chno="390" tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/416625-8c.png" group-title="Mundo y Cultura", MARÍA VISIÓN
 #EXTVLCOPT:network-caching=1000
 https://1601580044.rsc.cdn77.org/live/_jcn_/amls:Mariavision/playlist.m3u8
-
-#EXTINF:-1 tvg-id="I303.33527.schedulesdirect.org" tvg-name="enlace" tvg-chno="391" tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/416627-8c.png" group-title="Mundo y Cultura", enlace
-#EXTVLCOPT:network-caching=1000
-https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="I193.58646.schedulesdirect.org" tvg-name="CNN ᴴᴰ" tvg-chno="816" tvg-logo="https://www.izzigo.tv/images/repository/060/257060-LOGO-m.png" group-title="Noticias", CNN ᴴᴰ
-#EXTVLCOPT:network-caching=1000
-https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 
 #EXTINF:-1 tvg-id="USBD350002623" tvg-name="Classica" tvg-chno="708" tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/425477-8c.png" group-title="Música", Classica
 #EXTVLCOPT:network-caching=1000
@@ -592,9 +560,6 @@ https://cablered.iptvperu.tv:1936/cablered/Cartoonito/playlist.m3u8
 
 #EXTINF:-1, Adult Swim LA: 
 https://cablered.iptvperu.tv:1936/cablered/adultswing_new/playlist.m3u8
-
-#EXTINF:-1, DM Kids TV: 
-https://cablered.iptvperu.tv:1936/cablered/dmkidstv.stream/playlist.m3u8
 
 #EXTINF:-1, Zoomoo: 
 https://cablered.iptvperu.tv:1936/cablered/zoomoo_new/playlist.m3u8
